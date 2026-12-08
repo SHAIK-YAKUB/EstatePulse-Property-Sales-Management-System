@@ -1,0 +1,22 @@
+# Maven build output
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Local environment files (real secrets)
+.env
+.env.local
+.env.*.local
+
+# Uploaded property media
+uploads/
+
+# IDE & Windows OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+*.log
+Thumbs.db
+.DS_Store
